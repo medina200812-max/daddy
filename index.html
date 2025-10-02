@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoDaddy-Inspired Landing Page</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #fafbfc;
+        color: #222;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .navbar {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+        padding: 16px 0;
+      }
+      .logo {
+        font-weight: bold;
+        font-size: 1.5rem;
+        color: #27a745;
+      }
+      .nav-links a,
+      .nav-actions a {
+        margin: 0 12px;
+        text-decoration: none;
+        color: #222;
+        font-weight: 500;
+      }
+      .nav-actions {
+        float: right;
+      }
+      .hero {
+        background: #f5f5f5;
+        padding: 48px 0 32px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .hero-content {
+        max-width: 500px;
+      }
+      .hero-content h1 {
+        font-size: 2.5rem;
+        margin-bottom: 16px;
+      }
+      .hero-content p {
+        font-size: 1.2rem;
+        margin-bottom: 24px;
+      }
+      .domain-search input {
+        padding: 10px;
+        width: 60%;
+        border: 1px solid #ccc;
+        border-radius: 4px 0 0 4px;
+        outline: none;
+      }
+      .domain-search button {
+        padding: 10px 20px;
+        border: none;
+        background: #27a745;
+        color: #fff;
+        border-radius: 0 4px 4px 0;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      .steps {
+        background: #fff;
+        padding: 48px 0;
+      }
+      .steps-list {
+        display: flex;
+        gap: 32px;
+        flex-wrap: wrap;
+      }
+      .step {
+        background: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        padding: 24px;
+        flex: 1;
+        min-width: 280px;
+        text-align: center;
+      }
+      .step h3 {
+        margin-top: 16px;
+        font-size: 1.2rem;
+      }
+      .step button {
+        margin-top: 16px;
+        background: #222;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .features {
+        background: #f5f5f5;
+        padding: 40px 0;
+        display: flex;
+        justify-content: center;
+      }
+      .feature {
+        flex: 1;
+        margin: 0 16px;
+        background: #fff;
+        border-radius: 8px;
+        padding: 24px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        min-width: 220px;
+        text-align: center;
+      }
+      .templates {
+        background: #f5f5f5;
+        padding: 40px 0;
+      }
+      .template-gallery {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .template-gallery > div {
+        width: 200px;
+        height: 120px;
+        background: #e0e0e0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        font-weight: 500;
+        color: #444;
+      }
+      .templates button {
+        margin-top: 24px;
+        background: #27a745;
+        color: #fff;
+        border: none;
+        padding: 10px 24px;
+        border-radius: 4px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+      footer {
+        background: #222;
+        color: #fff;
+        padding: 24px 0;
+        text-align: center;
+        margin-top: 40px;
+      }
+      @media (max-width: 900px) {
+        .steps-list,
+        .template-gallery {
+          flex-direction: column;
+          gap: 16px;
+        }
+        .features {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <div class="logo">GoDaddy</div>
+        <nav class="nav-links">
+          <a href="#">Domains</a>
+          <a href="#">Websites & Hosting</a>
+          <a href="#">Email & Marketing</a>
+          <a href="#">Pricing</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="#" class="login">Sign In</a>
+          <a href="#" class="cart">Cart</a>
+        </div>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Tools to start your business</h1>
+          <p>
+            Find the perfect domain, build your website, and grow your brand
+            online.
+          </p>
+          <form class="domain-search">
+            <input type="text" placeholder="Search domain" />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+        <div
+          class="hero-image"
+          style="width: 320px; height: 180px; margin-top: 20px"
+        >
+          <img
+            src="assets/fiveth.png"
+            alt="Hero"
+            style="
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              border-radius: 8px;
+            "
+          />
+        </div>
+      </div>
+    </section>
+    <main>
+      <section class="steps">
+        <div class="container">
+          <h2>Success in 3 easy steps</h2>
+          <div class="steps-list">
+            <div class="step">
+              <img
+                src="assets/first.png"
+                alt="Website"
+                style="
+                  width: 100%;
+                  height: 180px;
+                  object-fit: cover;
+                  border-radius: 8px;
+                "
+              />
+              <h3>1. Sell online with a website</h3>
+              <p>
+                Sell physical or digital products and services, and manage
+                everything in one place.
+              </p>
+              <button>Get Started</button>
+            </div>
+            <div class="step">
+              <img
+                src="assets/second.png"
+                alt="Payment"
+                style="
+                  width: 100%;
+                  height: 180px;
+                  object-fit: cover;
+                  border-radius: 8px;
+                "
+              />
+              <h3>2. Accept payments with lowest fees</h3>
+              <p>
+                Lowest transaction fees for both online and in-person payments.
+              </p>
+              <button>Start Getting Paid</button>
+            </div>
+            <div class="step">
+              <img
+                src="assets/third.png"
+                alt="POS Device"
+                style="
+                  width: 100%;
+                  height: 180px;
+                  object-fit: cover;
+                  border-radius: 8px;
+                "
+              />
+              <h3>3. Sell in-person with POS devices</h3>
+              <p>
+                New devices for any business. Accept payments easily and
+                quickly.
+              </p>
+              <button>Learn More</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="features">
+        <div class="container">
+          <div class="feature">
+            <h2>Domains</h2>
+            <p>Choose a domain that fits your business and brand.</p>
+          </div>
+          <div class="feature">
+            <h2>Websites & Hosting</h2>
+            <p>Build a beautiful website and get reliable hosting.</p>
+          </div>
+          <div class="feature">
+            <h2>Email & Marketing</h2>
+            <p>
+              Grow your business with professional email and marketing tools.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="templates">
+        <div class="container">
+          <h2>Templates designed to sell</h2>
+          <p>Choose from hundreds of templates for any idea and industry.</p>
+          <div class="template-gallery">
+            <img
+              src="assets/seventh.png"
+              alt="Template 1"
+              style="
+                width: 200px;
+                height: 120px;
+                object-fit: cover;
+                border-radius: 8px;
+              "
+            />
+            <img
+              src="assets/eighth.png"
+              alt="Template 2"
+              style="
+                width: 200px;
+                height: 120px;
+                object-fit: cover;
+                border-radius: 8px;
+              "
+            />
+            <img
+              src="assets/nineth.png"
+              alt="Template 3"
+              style="
+                width: 200px;
+                height: 120px;
+                object-fit: cover;
+                border-radius: 8px;
+              "
+            />
+            <img
+              src="assets/tenth.png"
+              alt="Template 4"
+              style="
+                width: 200px;
+                height: 120px;
+                object-fit: cover;
+                border-radius: 8px;
+              "
+            />
+          </div>
+          <button>Browse All Templates</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 GoDaddy. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- GoDaddy-style dark footer -->
+    <footer
+      style="background: #111; color: #fff; padding: 40px 0 0 0; margin-top: 0"
+    >
+      <div style="max-width: 1400px; margin: 0 auto; padding: 0 24px">
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px 16px;
+          "
+        >
+          <div style="flex: 2; min-width: 320px">
+            <h3 style="margin: 0 0 12px 0; font-size: 1.2rem">
+              Sign up for news and special offers
+            </h3>
+            <form style="display: flex; max-width: 500px">
+              <input
+                type="email"
+                placeholder="Email address"
+                style="
+                  flex: 1;
+                  padding: 12px;
+                  border: none;
+                  border-radius: 4px 0 0 4px;
+                  font-size: 1rem;
+                "
+              />
+              <button
+                type="submit"
+                style="
+                  padding: 12px 32px;
+                  background: #fff;
+                  color: #111;
+                  font-weight: bold;
+                  border: none;
+                  border-radius: 0 4px 4px 0;
+                  cursor: pointer;
+                "
+              >
+                Sign Up
+              </button>
+            </form>
+          </div>
+          <div style="flex: 1; min-width: 320px; text-align: center">
+            <div style="font-size: 1.1rem; margin-bottom: 8px">
+              We love taking your call.
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+              "
+            >
+              <img
+                src="assets/ele.png"
+                alt="GoDaddy guides"
+                style="height: 40px; vertical-align: middle"
+              />
+              <span style="font-size: 1.5rem; font-weight: bold"
+                >GoDaddy guides</span
+              >
+              <span style="font-size: 2rem; color: #7f8cff">&#8594;</span>
+            </div>
+          </div>
+        </div>
+        <hr
+          style="border: 0; border-top: 1px solid #222; margin: 32px 0 24px 0"
+        />
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px 16px;
+            justify-content: space-between;
+          "
+        >
+          <div style="min-width: 180px; flex: 1">
+            <b>About GoDaddy</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >About Us</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Newsroom</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Investor Relations</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Careers</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Corporate Responsibility</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Trust Center</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Legal</a
+            >
+          </div>
+          <div style="min-width: 180px; flex: 1">
+            <b>Help Center</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Help Center</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Community</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Venture Forward: Microbusiness Data</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >GoDaddy Blog</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Contact Us</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Report Abuse</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Resources</a
+            >
+          </div>
+          <div style="min-width: 180px; flex: 1">
+            <b>Resources</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Webmail</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >WHOIS</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >GoDaddy Mobile App</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >ICANN Confirmation</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Designers & Developers</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Corporate Domains</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Redeem Code</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Product Catalog</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Videos</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Business Name Generator</a
+            >
+          </div>
+          <div style="min-width: 180px; flex: 1">
+            <b>Partner Programs</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Affiliates</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Reseller Programs</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >GoDaddy Pro</a
+            >
+          </div>
+          <div style="min-width: 180px; flex: 1">
+            <b>Account</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >My Products</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Renewals & Billing</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Create Account</a
+            >
+          </div>
+          <div style="min-width: 180px; flex: 1">
+            <b>Shopping</b><br />
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Buy a Domain</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Websites</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >WordPress</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Hosting</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Web Security</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Email & Office</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Phone Numbers</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                text-decoration: none;
+                display: block;
+                margin: 6px 0;
+              "
+              >Promos</a
+            >
+          </div>
+        </div>
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin: 32px 0 0 0;
+            gap: 16px;
+          "
+        >
+          <div style="display: flex; align-items: center; gap: 12px">
+            <img src="assets/ele.png" alt="GoDaddy logo" style="height: 32px" />
+            <span style="font-size: 1.1rem; font-weight: bold">GoDaddy</span>
+            <span style="margin-left: 16px">United States - English</span>
+            <span style="margin-left: 16px">USD</span>
+          </div>
+          <div>
+            <a
+              href="#"
+              style="
+                color: #fff;
+                margin: 0 8px;
+                font-size: 1.3rem;
+                vertical-align: middle;
+              "
+              >&#xf09a;</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                margin: 0 8px;
+                font-size: 1.3rem;
+                vertical-align: middle;
+              "
+              >&#xf16d;</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                margin: 0 8px;
+                font-size: 1.3rem;
+                vertical-align: middle;
+              "
+              >&#xf099;</a
+            >
+            <a
+              href="#"
+              style="
+                color: #fff;
+                margin: 0 8px;
+                font-size: 1.3rem;
+                vertical-align: middle;
+              "
+              >&#xf167;</a
+            >
+          </div>
+        </div>
+        <div style="font-size: 0.95rem; color: #bbb; margin: 24px 0 0 0">
+          <div style="margin-bottom: 8px">
+            Copyright © 1999 - 2025 GoDaddy Operating Company, LLC. All Rights
+            Reserved. The GoDaddy word mark is a registered trademark of
+            GoDaddy.com, LLC in the US and other countries. The "GO" logo is a
+            registered trademark of GoDaddy.com, LLC in the US.
+          </div>
+          <div style="margin-bottom: 8px">
+            Use of this Site is subject to express terms of use. By using this
+            site, you signify that you agree to be bound by these
+            <a href="#" style="color: #7f8cff">Universal Terms of Service</a>.
+          </div>
+          <div>
+            <a href="#" style="color: #bbb; margin-right: 16px">Legal</a>
+            <a href="#" style="color: #bbb; margin-right: 16px"
+              >Privacy Policy</a
+            >
+            <a href="#" style="color: #bbb; margin-right: 16px">Cookies</a>
+            <a href="#" style="color: #bbb"
+              >Do not sell my personal information</a
+            >
+          </div>
+        </div>
+        <div style="height: 24px"></div>
+      </div>
+    </footer>
+  </body>
+</html>
